@@ -31,13 +31,9 @@ Document your testing by selecting **View ->  Show Terminal** in BlueJ and then 
 | BB1DSC1 | BSc Data Science |
 | BB1BMI1 | BSc Business Management |
 
-*To be replaced by students own screen shot*   
+![Enrolments Tests Stage 1](https://github.com/Josh-Sweeney/BlueJApps/blob/master/app211-enrollments/Screenshot%202021-09-24%20124225.png)    
 
-![Enrolments Tests Stage 1](https://github.com/BNU-CO452-Derek/BlueJ-Apps21/blob/main/app211-enrollments/stage1.jpg)    
-
-*To be replaced by a link to the students own text file*  
-
-[Tests Stage 1](https://github.com/BNU-CO452-Derek/BlueJ-Apps21/blob/main/app211-enrollments/Tests01.txt)
+[Tests Stage 1](https://github.com/Josh-Sweeney/BlueJApps/blob/master/app211-enrollments/Tests01.txt)
 
 ## New Requirements
 1. A new class called Module
