@@ -63,11 +63,7 @@ Document your testing by selecting **View ->  Show Terminal** in BlueJ and then 
 [Tests Stage 2](https://github.com/Josh-Sweeney/BlueJApps/blob/master/app211-enrollments/Tests02.txt)
 
 ## BlueJ UML Design
-![App211 Class Diagram](https://github.com/BNU-CO452-Derek/BlueJ-Apps21/blob/main/app211-enrollments/stage3.jpg)
-
-This is produced using the BlueJ extension called UML Class Icons just to show the difference between a full UML class diagram and the simple class diagram produced by BlueJ.
-    
-[How to Install BlueJ Extensions ](https://github.com/BNU-CO452/BlueJ-Apps/wiki/BlueJ-Extensions)
+![App211 Class Diagram](https://github.com/Josh-Sweeney/BlueJApps/blob/master/app211-enrollments/UML%20Diagram.png)
 
 ## Example Evaluation
 *Usually completed by the student*
