@@ -1,5 +1,5 @@
 # App21-01 Student Enrolments
-![App211-enrollments](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/App211a.jpg)
+![App211-enrollments](https://github.com/Josh-Sweeney/BlueJApps/blob/master/app211-enrollments/Cover.png)
 ## Description
 This app is modelled on the way BNU (Bucks New University) works, and this is similar to most universities in the uk.      
 See [BSc Awards](https://github.com/BNU-CO452/BlueJ-Apps/wiki/BSc-Awards)
