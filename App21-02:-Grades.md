@@ -94,8 +94,8 @@ The text file should be stored in the repository, and a link to that file added 
 ## Evaluation
 A list of 5 possible limitations of its functionality or improvements that could be made to this application to make it more useful
 
-1. Feature/Improvement/Limitation
-2. Feature/Improvement/Limitation
-3. Feature/Improvement/Limitation
-4. Feature/Improvement/Limitation
-5. Feature/Improvement/Limitation
+1. An improvement that can be made is to allow more than 4 modules to be added to a course in cases since a course may have more than 4 modules. 
+2. A limitation is the storage of the application as data is stored in memory rather than the disk meaning the data will be lost when the program is closed. For example, due to a power outage making it not ideal for use in a real setting.
+3. Removing unused classes such as unecessary getters and setters which could make the code easier to understand to an external programmer.
+4. An enumerator could be used to store class codes instead of using a string making the program more robust as it will stop incorrect course codes from entering the system. 
+5. Another improvement could be to store the marks of a module in the module class itself so that it can be accessed via a student instance rather than through a module mark, making the program easier to understand.
