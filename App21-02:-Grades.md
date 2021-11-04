@@ -78,18 +78,23 @@ Code needs to be added to:-
 The tests can be completed using the BlueJ object-bench and some test code.  The results recorded in the terminal window and saved as a text file.
 The text file should be stored in the repository, and a link to that file added here.
 
-<em>To be added by the student</em>
+[Tests stage 1 Terminal Window](https://github.com/Josh-Sweeney/BlueJApps/blob/master/app212-grades/Tests01.txt)
+![Tests stage 1 screenshot](https://github.com/Josh-Sweeney/BlueJApps/blob/master/app212-grades/Tests01.png)
 
-[Link to the Terminal Window Tests Stage 1]()     
-[Link to the Terminal Window Tests Stage 2]()
+[Tests stage 2 Terminal Window](https://github.com/Josh-Sweeney/BlueJApps/blob/master/app212-grades/Tests02.txt)
+![Tests stage 2 screenshot](https://github.com/Josh-Sweeney/BlueJApps/blob/master/app212-grades/Tests02.png)
+
+[Data validation tests Terminal Window](https://github.com/Josh-Sweeney/BlueJApps/blob/master/app212-grades/Data%20Validation%20Tests.txt)
+![Data validation tests screenshot](https://github.com/Josh-Sweeney/BlueJApps/blob/master/app212-grades/Data%20Validation%20Tests.png)
+
+[Advanced Requirements Terminal Window](https://github.com/Josh-Sweeney/BlueJApps/blob/master/app212-grades/Advanced%20Requirements%20Tests.txt)
+![Advanced Requirements screenshot](https://github.com/Josh-Sweeney/BlueJApps/blob/master/app212-grades/Advanced%20Requirements%20Tests.png)
 
 ## Real Marking System
 ![BNU-CMS](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/bnu-cms.jpg)
 
 ## Evaluation
 A list of 5 possible limitations of its functionality or improvements that could be made to this application to make it more useful
-
-<em>To be Added by the student</em>
 
 1. Feature/Improvement/Limitation
 2. Feature/Improvement/Limitation
