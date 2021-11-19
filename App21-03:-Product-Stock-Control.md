@@ -8,19 +8,19 @@ Each product must contain a name, and id and the quantity currently in stock.
 The application must simulate the following features
 1. Create a new product
 2. Print a product
-3. Add any number of new products to a stock list
 4. Buy various quantities of stock products
 5. Sell various quantities of stock products
+3. Add any number of new products to a stock list
 6. Print a list of all products and their stock levels   
 
 ## Main Requirements
 
 1. **Demo** Adding 10 new products to the stock list.
+5. **Demo** buying different quantities of 10 products
+6. **Demo** selling different quantities of 10 products
 2. **Remove** a product from the stock list based on ID
 3. **Print** a list of products based on part of the product name
 4. **Print** a list of products whose stock levels are low
-5. **Demo** buying different quantities of 10 products
-6. **Demo** selling different quantities of 10 products
 
 The program must use an **ArrayList<Product>** so that there is no limit to how many products can be added to stock.
 There must also be a class (StockDemo) whose sole purpose is to demonstrate that the application can meet these requirements.  
@@ -48,18 +48,10 @@ Test your app by:-
 10. Add the two products to the stock list
 11. Print the details of the stock list
 
-*to be replaced by the student*
-![Product Tests](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/app213-tests.jpg)
+![Test Stage 1](https://github.com/Josh-Sweeney/BlueJApps/blob/master/app213-products/Testing%20Stage%201%20Screenshot.png)
 
-*this image should be replaced by a screen shot taken by the student*
-### Stage 2: Testing Stock List
+### Stage 2: Testing StockDemo
 Test stage 2 of your app by:-
-1. Creating a Stock List
-2. Add 2 new Products
-3. Print list of 2 products
-
-### Stage 3: Testing StockDemo
-Test stage 3 of your app by:-
 1. Create a StockList
 2. Create a StockDemo with a StockList
 3. Adding 10 unique products
@@ -70,16 +62,13 @@ Test stage 3 of your app by:-
 8. List all products that start with a phrase (e.g. "Samsung")
 9. List all products whose stock levels are below a set level
 
-<em>To be added by the student</em>
+![Test Stage 2](https://github.com/Josh-Sweeney/BlueJApps/blob/master/app213-products/Testing%20Stage%202%20Screenshot.png)
 
-[A Link to the Terminal Window Printout of Tests Stage 1]()     
-[A Link to the Terminal Window Printout of Tests Stage 2]()     
-[A Link to the Terminal Window Printout of Tests Stage 3]()    
+[A Link to the Terminal Window Printout of Tests Stage 1](https://github.com/Josh-Sweeney/BlueJApps/blob/master/app213-products/Testing%20Stage%201%20Terminal)
+[A Link to the Terminal Window Printout of Tests Stage 2](https://github.com/Josh-Sweeney/BlueJApps/blob/master/app213-products/Testing%20Stage%202%20Terminal)
 
 ## Evaluation
 A list of 5 possible limitations of its functionality or improvements that could be made to this application to make it more useful
-
-<em>To be Added by the student</em>
 
 1. Feature/Improvement/Limitation
 2. Feature/Improvement/Limitation
