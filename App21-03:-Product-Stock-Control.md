@@ -65,13 +65,14 @@ Test stage 2 of your app by:-
 ![Test Stage 2](https://github.com/Josh-Sweeney/BlueJApps/blob/master/app213-products/Testing%20Stage%202%20Screenshot.png)
 
 [A Link to the Terminal Window Printout of Tests Stage 1](https://github.com/Josh-Sweeney/BlueJApps/blob/master/app213-products/Testing%20Stage%201%20Terminal)
+
 [A Link to the Terminal Window Printout of Tests Stage 2](https://github.com/Josh-Sweeney/BlueJApps/blob/master/app213-products/Testing%20Stage%202%20Terminal)
 
 ## Evaluation
 A list of 5 possible limitations of its functionality or improvements that could be made to this application to make it more useful
 
-1. Feature/Improvement/Limitation
-2. Feature/Improvement/Limitation
-3. Feature/Improvement/Limitation
-4. Feature/Improvement/Limitation
-5. Feature/Improvement/Limitation
+1. One limitation of this application is that it doesn't have an GUI, making it harder for 
+2. Another improvement that could be made is to rename the overload functions printProducts as, although they both print a list of filtered products, they perform different filters. By renaming these functions, it could improve the code readability to other programmers.
+3. A feature that could've been added was a feature to automatically resupply the stock whenever it falls under a certain threshold.
+4. A feature could've been added to filter the products based on more filters such as how many times a product was bought / sold.
+5. A limitation is that the products can only be added manually, which can be time consuming. This could be improved by adding a feature to import from a text file or database.
