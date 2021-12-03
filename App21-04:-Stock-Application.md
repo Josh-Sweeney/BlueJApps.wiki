@@ -1,5 +1,5 @@
 # App21-04: Stock Application (with console based UI)
-*Students need to take a copy of this wiki page for their documentation, See [Wiki Documentation](https://github.com/BNU-CO452/BlueJ-Apps/wiki/CO452-Wiki-Documentation) which has a link to a video demonstration*
+
 ## Java IDEs
 This is the first app that has a user interface, and therefore does not need to use the BlueJ Object-Bench which is a unique feature of BlueJ.
 Some students might like to switch to a professional Java IDE at this point.  The recommended IDE is IntelliJ, please read the [Java IDE wiki page](https://github.com/BNU-CO452/BlueJ-Apps/wiki/Java-IDEs) and use this [IntelliJ Template Repository](https://github.com/BNU-CO452/IJ-App214-stock/tree/master)
@@ -60,43 +60,37 @@ You may want to use the **StockDemo** class to add more products to the stock to
 1. **Re-Stock** Re-stock all the low stock items up to a set minimum level
 
 ## Program Design
+
 ### UML: Use Case Diagram
-![UML: Use Case Diagram](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/UCD-App05.jpg)
+![UML: Use Case Diagram](https://github.com/Josh-Sweeney/BlueJApps/blob/master/app214-stock/Use%20Case%20Diagram.png)
 
 ### UML: Class Diagram (10 marks)
 
 #### Visual Paradigm
-Visual Paradigm is a full CASE (Computer Aided Software Engineering) tool that can generate code from diagrams and diagrams from code.  Only the Standard Edition and above can create a class diagram from java code.  So you can use that by downloading and installing the 1 month free trial edition or use the Enterprise Edition from BucksAnywhere.   
 
-Please watch this video [How to Create Class and Use Case Diagrams using Visual Paradigm](https://www.youtube.com/watch?v=_eiKjYQ99ZM&feature=youtu.be&ab_channel=DerekPeacock)
-
-*The student must replace this UML diagram with their own class diagram!*
-
-![UML: Class Diagram](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/Class%20Diagram1.jpg)   
+![UML: Class Diagram](https://github.com/Josh-Sweeney/BlueJApps/blob/master/app214-stock/Class%20Diagram.jpg)   
 ## Testing
 
 ### Black Box Testing (10 marks)
 
-*The student must complete the following black box tests.  The actual product name and id can be changed*
-
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 | Print products | "print" | 10 Products printed |  | |
-| 02 | Quit App | "quit" | Application ends |  | |
-| 03 | Add Product | "add", new ID and name | Product added |  | |
-| 04 | Add Product | "add", existing ID | Error Message |  | |
-| 05 | Remove Product | "remove", existing ID | Product Removed |  | |
-| 06 | Remove Product | "remove", non-existing ID | Error Message |  | |
-| 07 | Buy Product | "buy", id = 100, amount = 4 | Stock increased by 4 |  | |
-| 08 | Sell Product | "sell", id = 100, amount = 4 | Stock decreased by 4 |  | |
-| 09 | Search Products | "search", name = "xxx" | Products that match "xxx" |  | |
-| 10 | Low stock Products | "low stock", quantity = 1 | List of low stock products |  | |
-| 11 | Re-stock Products | "re-stock", quantity = 1 | List of products re-stocked |  | |
+| 01 | Print products | "print" | 10 Products printed | 10 products were printed | The products were as defined in the StockDemo constructor |
+| 02 | Quit App]] | "quit" | Application ends | The application exited | |
+| 03 | Add Product | "add", new ID and name | Product added | A new product was added to the stock list. | |
+| 04 | Add Product | "add", existing ID | Error Message | The error message "Product 'test' already exists in the stock list" | As shown when the stock list was printed. |
+| 05 | Remove Product | "remove", existing ID | Product Removed | The existing product was removed from the stock list. | As shown when the stock list was printed. |
+| 06 | Remove Product | "remove", non-existing ID | Error Message | The error message "Cannot remove product with ID 999 as it doesn't exist. | |
+| 07 | Buy Product | "buy", id = 102, amount = 4 | Stock increased by 4 | The stock level of the product with ID 102 was increased by 4 | As shown when the stock list is printed. |
+| 08 | Sell Product | "sell", id = 102, amount = 4 | Stock decreased by 4 | The stock level of the product with ID 102 was decreased by 4 | As show when the stock list is printed. |
+| 09 | Search Products | "search", name = "S5" | Products that match "S5" | The program filtered the stock list and printed 1 product | This was the only product to contain "S5" in its title |
+| 10 | Low stock Products | "stock", quantity = 5 | List of low stock products | The program filtered the stock list and printed the products under a quantity of 5 | Product 102 was bought with a quantity of 5 which was not shown in this list |
+| 11 | Re-stock Products | "restock", quantity = 5 | List of products re-stocked | The program restocked the products with a quantity under 5 | The program outputted a message to the user for each product that was restocked |
 
 *The student must provide a link to a text file recording (or recordings) of this testing from a terminal window*   
 
-[Tests 1 to 6.txt]()   
-[Tests 7 to 11.txt]()   
+[Tests 1 to 6.txt](https://github.com/Josh-Sweeney/BlueJApps/blob/master/app214-stock/Tests%201%20-%206.txt)   
+[Tests 7 to 11.txt](https://github.com/Josh-Sweeney/BlueJApps/blob/master/app214-stock/Tests%207%20-%2011.txt)   
 
 ## Evaluation (10  Marks)
 *Imagine that Amazon were considering switching to use your java application, name the 5 most important features that you would need to add in order for it to be useable to Amazon*
