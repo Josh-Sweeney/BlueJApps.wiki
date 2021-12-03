@@ -87,15 +87,12 @@ You may want to use the **StockDemo** class to add more products to the stock to
 | 10 | Low stock Products | "stock", quantity = 5 | List of low stock products | The program filtered the stock list and printed the products under a quantity of 5 | Product 102 was bought with a quantity of 5 which was not shown in this list |
 | 11 | Re-stock Products | "restock", quantity = 5 | List of products re-stocked | The program restocked the products with a quantity under 5 | The program outputted a message to the user for each product that was restocked |
 
-*The student must provide a link to a text file recording (or recordings) of this testing from a terminal window*   
-
 [Tests 1 to 6.txt](https://github.com/Josh-Sweeney/BlueJApps/blob/master/app214-stock/Tests%201%20-%206.txt)   
 [Tests 7 to 11.txt](https://github.com/Josh-Sweeney/BlueJApps/blob/master/app214-stock/Tests%207%20-%2011.txt)   
 
 ## Evaluation (10  Marks)
-*Imagine that Amazon were considering switching to use your java application, name the 5 most important features that you would need to add in order for it to be useable to Amazon*
-1. Feature/Improvement/Limitation
-2. Feature/Improvement/Limitation
-3. Feature/Improvement/Limitation
-4. Feature/Improvement/Limitation
-5. Feature/Improvement/Limitation
+1. An improvement would be to interface with a database instead of classes and objects so that data wouldn't be lost after quiting the program.
+2. Products could be further categorised so that searching for products could be more effective by product type / category. 
+3. The program could use a GUI instead of a CLI so that some users could use the program more easily. 
+4. The only form of output is text on the program meaning notifications cannot be sent out if products fall under a certain quantity, for example. 
+5. The program can only be used from one machine making it impossible for multiple users on different devices to use the program with the same data. 
