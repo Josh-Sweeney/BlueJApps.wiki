@@ -73,5 +73,7 @@ These walkthroughs should include*
 ## Programming Issues (20 marks for 10 issues)
 *Each member of the team must have posted at least 5 issues and a total of 10 issues*
 
+1. [Cannot Exit Park](https://github.com/Josh-Sweeney/BlueJApps/issues/1)
+
 ## Application Evaluation (10 Marks for 5 improvements)
 *An evaluation with list of at least 5 ways the game can be improved or extended.*
