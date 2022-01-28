@@ -71,9 +71,17 @@ These walkthroughs should include*
 ![Example Game](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/Zuul-01.jpg)
 
 ## Programming Issues (20 marks for 10 issues)
-*Each member of the team must have posted at least 5 issues and a total of 10 issues*
-
 1. [Cannot Exit Park](https://github.com/Josh-Sweeney/BlueJApps/issues/1)
+2. [Forest to Cave exit should be east according to the map](https://github.com/Josh-Sweeney/BlueJApps/issues/2)
+3. [Incorrect town centre exits](https://github.com/Josh-Sweeney/BlueJApps/issues/3)
+4. [Take item command not working](https://github.com/Josh-Sweeney/BlueJApps/issues/4)
+5. [Cannot exit from forest to park](https://github.com/Josh-Sweeney/BlueJApps/issues/5)
+6. [Exit descriptions are incorrect](https://github.com/Josh-Sweeney/BlueJApps/issues/6)
+7. [Cannot exit from cave to forest](https://github.com/Josh-Sweeney/BlueJApps/issues/7)
+8. [Cannot exit from town centre](https://github.com/Josh-Sweeney/BlueJApps/issues/8)
+9. [Cannot exit from Market](https://github.com/Josh-Sweeney/BlueJApps/issues/9)
+10. [Cannot exit from Barber](https://github.com/Josh-Sweeney/BlueJApps/issues/10)
+
 
 ## Application Evaluation (10 Marks for 5 improvements)
 *An evaluation with list of at least 5 ways the game can be improved or extended.*
