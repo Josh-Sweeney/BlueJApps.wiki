@@ -75,6 +75,11 @@ This can be reversed engineered or created from scratch before coding is complet
 9. [Cannot exit from Market](https://github.com/Josh-Sweeney/BlueJApps/issues/9)
 10. [Cannot exit from Barber](https://github.com/Josh-Sweeney/BlueJApps/issues/10)
 
-
 ## Application Evaluation (10 Marks for 5 improvements)
-*An evaluation with list of at least 5 ways the game can be improved or extended.*
+My application met the client requirements, however there are improvements I could make to extend / improve the functionality of the game:
+
+1. Using a Graphical User Interface would improve the user experience as they would be able to visualise where they are and what they can do in each room.
+2. Adding sound effect and music could improve the user experience to help the user understand what consequences their actions have as well as increasing their immersion in the game.
+3. Adding colour to the game, such as colouring the text of items, could improve the user experience as the objectives of the game would become more apparent.
+4. Adding more hazards to the games, such as enemies, would extend the game as well as adding a level of difficulty as the player would have to defeat the enemies to progress.
+5. In addition to the previous point, adding more items and commands such as a sword and attack command would extend the game allowing the player to attack enemies, improving the overall user experience of the game. 
