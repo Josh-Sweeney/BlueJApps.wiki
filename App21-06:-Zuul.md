@@ -1,16 +1,7 @@
 # App21-06: Zuul Game - Console Application
-*[IntelliJ Ultimate IDEA IJ-App06-Zuul Project](https://github.com/BNU-CO452/BlueJ-Apps)*
 
 ## Description (10 Marks)
-*The student should write a description of their specific game, including how the game can be won or lost*     
-
-This game is based on the classic console based game  *Colossal Cave Adventure* by Will Crowther (1975) see
-  
-* [Colossal Cave Adventure Short Play](https://www.youtube.com/watch?v=sfGrPM5Bxeo&ab_channel=FridayNightArcade)     
-* [Colossal Cave Adventure Play Through](https://www.youtube.com/watch?v=O3etkSoHrR8&ab_channel=GladeSwope)      
-* [Colossal Cave Adventure Clone GitHub Repo](https://www.youtube.com/watch?v=UFu1WGJP6rQ&ab_channel=RedHatDeveloper)  
-* [GitHub Repository](https://github.com/tvall43/open-adventure)   
-* [Play the Game](https://grack.com/demos/adventure/)
+This game is based on the console based game **Colossal Cave Adventure** by **Will Crowther (1975)**. In this game, the player can navigate between areas of a small village to find and collect gold. The village consists of 8 main areas: the park, forest, cave, theatre, pub, barber, bank and the town centre. Each area contains 1 gold that the player needs to find in order to win the game. The player will need to make use of items, that can be found throughout the game, in order to find all 8 of the gold in order to win the game. Once the player's score reaches 40 (5 for each gold) then they will win the game. 
 
 ## User Requirements (10 Marks)
 *The student should replace the general user requirements below with a full set of specific user requirements of their chosen game* 
