@@ -31,7 +31,6 @@ This can be reversed engineered or created from scratch before coding is complet
 ![Class Diagram](https://github.com/Josh-Sweeney/BlueJApps/blob/master/app216-zuul/Class%20Diagram.png)
 
 ## Black Box Testing (20 marks for 20 Black Box Tests)
-*Each member of the team must product at least 10 Black Box tests and a minimum of 20 in total*
 | Test No | Proposed Test                                     | Data Entered                             | Expected Result                                        | Actual Result                                        | Comments |
 |:-------:|---------------------------------------------------|------------------------------------------|--------------------------------------------------------|------------------------------------------------------|----------|
 |   01    | Go north from park                                | "go north" from park                     | The player will enter the forest                       | The player entered the forest                        |          |
