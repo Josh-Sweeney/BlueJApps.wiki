@@ -38,11 +38,28 @@ Using this pattern each **Command** is a kind of **ZuulCommand** (inheritance) a
 
 ## Black Box Testing (20 marks for 20 Black Box Tests)
 *Each member of the team must product at least 10 Black Box tests and a minimum of 20 in total*
-| Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
-|:---:|-----|------|------|------|------|    
-| 01 | South from Valley  | "Go South" from valley | Enter Slit |  | |    
-| 02 | West from Valley | "Go West" from valley | No exit message |  | |    
-| 03 | Wrong Direction | "Go Home" from valley | Go where? message |  | |    
+| Test No | Proposed Test                                     | Data Entered                             | Expected Result                                        | Actual Result                                        | Comments |
+|:-------:|---------------------------------------------------|------------------------------------------|--------------------------------------------------------|------------------------------------------------------|----------|
+|   01    | Go north from park                                | "go north" from park                     | The player will enter the forest                       | The player entered the forest                        |          |
+|   02    | Go east from forest                               | "go east" from forest                    | The player will enter the cave                         | The player entered the cave                          |          |
+|   03    | Go west from cave                                 | "go west" from cave                      | The player will enter the forest                       | The player entered the forest                        |          |
+|   04    | Go south from forest                              | "go south" from forest                   | The player will enter the park                         | The player entered the park                          |          |
+|   05    | Go west from park                                 | "go west" from park                      | The player will enter the town centre                  | The player entered the town centre                   |          |
+|   06    | Go south from town centre                         | "go south" from town centre              | The player will enter the market                       | The player entered the market                        |          |
+|   07    | Go north from market                              | "go north" from market                   | The player will enter the town centre                  | The player entered the town centre                   |          |
+|   08    | Go south west from town centre                    | "go south-west" from town centre         | The player will enter the theatre                      | The player entered the theatre                       |          |
+|   09    | Go north east from theatre                        | "go north-east" from the theatre         | The player will enter the town centre                  | The player entered the town centre                   |          |
+|   10    | Go west from town centre                          | "go west" from town centre               | The player will enter the pub                          | The player entered the pub                           |          |
+|   11    | Go east from pub                                  | "go east" from pub                       | The player will enter the town centre                  | The player entered the town centre                   |          |
+|   12    | Go north west from town centre                    | "go north-west" from the the town centre | The player will enter the bank                         | The player entered the bank                          |          |
+|   13    | Go south east from the bank                       | "go south-east" from the pub             | The player will enter the town centre                  | The player entered the town centre                   |          |
+|   14    | Go north from the town centre                     | "go north" from the town centre          | The player will enter the market                       | The player entered the market                        |          |
+|   15    | Go south from the market                          | go "south" from the market               | The player will enter the town centre                  | The player entered the town centre                   |          |
+|   16    | The player can talk to the flower salesman        | "talk flower-salesman" in the barber     | The game will output "You can take these flowers. "    | The game outputted "You can take these flowers. "    |          |
+|   17    | The player can take the flowers                   | "take flowers" in the market             | The flowers will be placed in their inventory          | The flowers entered the player's inventory           |          |
+|   18    | The player can use the flowers                    | "use flowers" in the forest              | The bees will move and gold will be added to the room  | The bees moved and the gold was added to the room    |          |
+|   19    | The game is won when the player collects all gold | "take gold" in all rooms                 | The game will output "You have won the game! "         | The game outputted "You have won the game! "         |          |
+|   20    | The game is lost once 15 minutes pass             | "help" after waiting 15 minutes          | The game will output "Game over! Thanks for playing. " | The game outputted "Game Over! Thanks for playing. " |          |
 ## Game Walkthroughs (Testing 40% of total)
 
 *To test the game the student must produce one example walkthrough of playing the game such as the one shown below, and demonstrate a walkthrough live.
