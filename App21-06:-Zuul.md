@@ -21,10 +21,8 @@ I have been tasked with creating a new small version of Zuul to use as a proof o
 ## Software Design (20 Marks)
 
 ### UML Use Case Diagram (20 Marks for 10 use cases)
-*The student should add a use case diagram summarising the functionality of the game.  
-This can be reversed engineered or created from scratch before coding is completed.* 
 
-![Use Case Diagram](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/App06%20Use%20Cases.jpg)  
+![Use Case Diagram](https://github.com/Josh-Sweeney/BlueJApps/blob/master/app216-zuul/Use%20Case%20Diagram.png)
 
 ### UML Class Diagram (20 marks for 10 classes)
 
