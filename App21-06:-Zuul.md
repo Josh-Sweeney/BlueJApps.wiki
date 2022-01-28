@@ -61,19 +61,13 @@ Using this pattern each **Command** is a kind of **ZuulCommand** (inheritance) a
 |   19    | The game is won when the player collects all gold | "take gold" in all rooms                 | The game will output "You have won the game! "         | The game outputted "You have won the game! "         |          |
 |   20    | The game is lost once 15 minutes pass             | "help" after waiting 15 minutes          | The game will output "Game over! Thanks for playing. " | The game outputted "Game Over! Thanks for playing. " |          |
 ## Game Walkthroughs (Testing 40% of total)
-
-*To test the game the student must produce one example walkthrough of playing the game such as the one shown below, and demonstrate a walkthrough live.
-These walkthroughs should include*
-
-1. Going into each of the rooms
-2. Winning the game
-3. Loosing the game
-4. Picking up each item
-5. Using each item
-6. Using each command word
-7. Updating the player status and score
-   
-![Example Game](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/Zuul-01.jpg)
+1. [Going into each of the rooms](https://github.com/Josh-Sweeney/BlueJApps/blob/master/app216-zuul/Walkthrough%201.txt)
+2. [Winning the game](https://github.com/Josh-Sweeney/BlueJApps/blob/master/app216-zuul/Walkthrough.txt)
+3. [Loosing the game](https://github.com/Josh-Sweeney/BlueJApps/blob/master/app216-zuul/Walkthrough%20-%20Lose%20Game.txt)
+4. [Picking up each item](https://github.com/Josh-Sweeney/BlueJApps/blob/master/app216-zuul/Walkthrough.txt)
+5. [Using each item](https://github.com/Josh-Sweeney/BlueJApps/blob/master/app216-zuul/Walkthrough.txt)
+6. [Using each command word](https://github.com/Josh-Sweeney/BlueJApps/blob/master/app216-zuul/Walkthrough%20-%20All%20commands.txt)
+7. [Updating the player status and score](https://github.com/Josh-Sweeney/BlueJApps/blob/master/app216-zuul/Walkthrough.txt)
 
 ## Programming Issues (20 marks for 10 issues)
 1. [Cannot Exit Park](https://github.com/Josh-Sweeney/BlueJApps/issues/1)
