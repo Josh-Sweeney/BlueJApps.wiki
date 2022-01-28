@@ -4,18 +4,16 @@
 This game is based on the console based game **Colossal Cave Adventure** by **Will Crowther (1975)**. In this game, the player can navigate between areas of a small village to find and collect gold. The village consists of 8 main areas: the park, forest, cave, theatre, pub, barber, bank and the town centre. Each area contains 1 gold that the player needs to find in order to win the game. The player will need to make use of items, that can be found throughout the game, in order to find all 8 of the gold in order to win the game. Once the player's score reaches 40 (5 for each gold) then they will win the game. 
 
 ## User Requirements (10 Marks)
-*The student should replace the general user requirements below with a full set of specific user requirements of their chosen game* 
+I have been tasked with creating a new small version of Zuul to use as a proof of concept.
 
-You have been tasked with creating a new small version of Zuul to use as proof of concept.  
-For this purpose you game should contain a minimum of 8 locations.  
-The game prototype must include the following new features:-
-1. Add a Player object with status including 2 attributes such as energy level and a score.
-2. A set of Items that the player can pick up and use (minimum of 4)
-3. A Map object that contains a set of at least 8 interconnected locations
-4. An increased set of recognised commands (minimum of 2 additional commands)
-5. A clear single objective with a way of winning the game, and losing the game.
-
-Students can work in teams of 2 for this application.
+ - The game must contain a map with the following locations: park, forest, cave, town centre, pub, theatre, bank, barber and market.
+ - The player must be able to collect the following items: gold, torch, flowers and coin.
+ - The torch must be used to light up the cave so the player can collect the gold, in the cave. 
+ - The flowers must be used to distract the bees in the forest, so the player can collect the gold.
+ - The coin must be used to give to the barber, to collect the gold.
+ - The player must be able to win the game by collecting all of the gold in each room.
+ - The game must contain commands to: talk to people, collect items, use items and to give help to the player
+ - The player must be able to lose the game by failing to collect all of the gold within 15 minutes
 
 ## Zuul Locations (10 Marks)
 *The student should replace this simple diagram to show how all the locations in the new game connect*
