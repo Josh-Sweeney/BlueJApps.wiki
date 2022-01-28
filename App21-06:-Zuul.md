@@ -27,14 +27,8 @@ This can be reversed engineered or created from scratch before coding is complet
 ![Use Case Diagram](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/App06%20Use%20Cases.jpg)  
 
 ### UML Class Diagram (20 marks for 10 classes)
-*The student should replace this class diagram with a full class diagram of their completed game showing attributes and methods* 
 
-The design must be an extension of this basic design which is based on the [Command Design Pattern](https://refactoring.guru/design-patterns/command).
-Using this pattern each **Command** is a kind of **ZuulCommand** (inheritance) and is responsible for executing that command.
-
-![Basic Design](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/App21-06%20Classes.jpg)
-
-*The student should include a more detailed Class Diagram *
+![Class Diagram](https://github.com/Josh-Sweeney/BlueJApps/blob/master/app216-zuul/Class%20Diagram.png)
 
 ## Black Box Testing (20 marks for 20 Black Box Tests)
 *Each member of the team must product at least 10 Black Box tests and a minimum of 20 in total*
@@ -60,6 +54,7 @@ Using this pattern each **Command** is a kind of **ZuulCommand** (inheritance) a
 |   18    | The player can use the flowers                    | "use flowers" in the forest              | The bees will move and gold will be added to the room  | The bees moved and the gold was added to the room    |          |
 |   19    | The game is won when the player collects all gold | "take gold" in all rooms                 | The game will output "You have won the game! "         | The game outputted "You have won the game! "         |          |
 |   20    | The game is lost once 15 minutes pass             | "help" after waiting 15 minutes          | The game will output "Game over! Thanks for playing. " | The game outputted "Game Over! Thanks for playing. " |          |
+
 ## Game Walkthroughs (Testing 40% of total)
 1. [Going into each of the rooms](https://github.com/Josh-Sweeney/BlueJApps/blob/master/app216-zuul/Walkthrough%201.txt)
 2. [Winning the game](https://github.com/Josh-Sweeney/BlueJApps/blob/master/app216-zuul/Walkthrough.txt)
